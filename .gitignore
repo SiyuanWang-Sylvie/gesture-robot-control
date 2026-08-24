@@ -1,0 +1,31 @@
+# 虚拟环境
+venv/
+.venv/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 测试文件
+test_*.py
+*.test.py
+
+# 图片/视频（太大的文件）
+*.mp4
+*.avi
+*.jpg
+*.jpeg
+*.png
+
+# IDE 配置
+.vscode/
+.idea/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 本地配置文件（不含 API Key 的示例除外）
+config_local.py
+*.local.py
