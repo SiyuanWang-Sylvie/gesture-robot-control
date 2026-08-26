@@ -7,7 +7,7 @@ import mediapipe as mp
 from mediapipe.tasks import python
 from mediapipe.tasks.python import vision
 
-from config import WINDOW_WIDTH, WINDOW_HEIGHT, FRAME_INTERVAL
+from config import WINDOW_WIDTH, WINDOW_HEIGHT, FRAME_INTERVAL, CONFIRM_THRESHOLD
 from gesture_recognizer import recognize_gesture
 from robot_controller import RobotController
 
@@ -46,8 +46,6 @@ def main():
     last_detected_gesture = "UNKNOWN"
     # 连续识别为同一手势的计数器
     gesture_confirm_count = 0
-    # 需要连续确认多少帧才更新（值越大越稳定，但响应延迟越大）
-    CONFIRM_THRESHOLD = 2
     
     print("✅ 系统启动完成！")
     print("手势说明：手掌张开→前进 | 握拳→停止 | 竖起大拇指→后退 | 食指指向左/右→左转/右转")
